@@ -1,0 +1,21 @@
+# Virtual Environments
+myvenv/
+venv/
+.env
+
+# Google Credentials (SECURITY RISK - NEVER COMMIT THESE)
+credentials.json
+token.json
+
+# Cache & Logs
+__pycache__/
+*.pyc
+*.log
+runner.log
+daily_summary.log
+
+# WhatsApp Selenium Profile (Contains personal session data)
+whatsapp_profile/
+
+# MCP Temp Files
+*.tmp
